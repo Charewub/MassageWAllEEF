@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Dashboard · Message Wall</title>
-  <link rel="stylesheet" href="./style.css?v=3">
+  <link rel="stylesheet" href="./style.css?v=5">
 </head>
 <body>
   <main class="wall">
@@ -18,6 +18,19 @@
       <div id="cards"></div>
     </section>
   </main>
-  <script type="module" src="./dashboard.js?v=2"></script>
+  <dialog id="letter-dialog" aria-labelledby="letter-title">
+    <div class="letter-stage">
+      <form method="dialog" class="letter-controls">
+        <button type="submit" class="letter-close" aria-label="ปิดจดหมาย" autofocus>×</button>
+      </form>
+      <div class="letter-envelope" aria-hidden="true"><span></span></div>
+      <div class="letter-sheet">
+        <h2 id="letter-title">ข้อความจากผู้ร่วมกิจกรรม</h2>
+        <p id="letter-message"></p>
+        <p id="letter-author"></p>
+      </div>
+    </div>
+  </dialog>
+  <script type="module" src="./dashboard.js?v=5"></script>
 </body>
 </html>

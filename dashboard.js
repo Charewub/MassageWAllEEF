@@ -5,7 +5,19 @@ const byId = id => document.getElementById(id);
 const status = byId('status');
 const cardList = byId('cards');
 const random = byId('random');
+const dialog = byId('letter-dialog');
 const cards = new Map();
+
+function presentLetter(message, author) {
+  byId('letter-message').textContent = message;
+  byId('letter-author').textContent = author;
+  dialog.showModal();
+  dialog.querySelector('.letter-sheet').scrollTop = 0;
+}
+
+dialog.addEventListener('click', event => {
+  if (event.target === dialog) dialog.close();
+});
 const views = new Map();
 let busy = false;
 
@@ -89,6 +101,7 @@ try {
       card.classList.add('selected', 'turn');
       if (isRandom) card.scrollIntoView({block: 'nearest'});
       status.textContent = 'เปิดการ์ดแล้ว';
+      presentLetter(copy.textContent, author.textContent);
     } catch (error) {
       console.error(error);
       status.textContent = 'เปิดการ์ดไม่สำเร็จ กรุณาลองอีกครั้ง';
