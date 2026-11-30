@@ -1,13 +1,24 @@
 <!doctype html>
 <html lang="th">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Message Wall</title>
-<link rel="stylesheet" href="./style.css">
-<main><form id="entry">
-<h1>Message Wall</h1><h2>ฝากข้อความ</h2>
-<label for="name">ชื่อของคุณ</label><input id="name" name="name" maxlength="80" required>
-<label for="message">ข้อความ</label><textarea id="message" name="message" maxlength="1000" required></textarea>
-<button disabled>ส่งข้อความ</button>
-</form><p id="status" role="status">กำลังเชื่อมต่อ…</p></main>
-<script type="module" src="./player.js"></script>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ฝากข้อความ · Message Wall</title>
+  <link rel="stylesheet" href="./style.css?v=3">
+</head>
+<body>
+  <main class="player">
+    <header class="brand"><span class="brand-mark" aria-hidden="true">✦</span> Message Wall</header>
+    <form id="entry" class="entry">
+      <h1>ฝากข้อความ</h1>
+      <label for="name">ชื่อของคุณ</label>
+      <input id="name" name="name" autocomplete="name" maxlength="80" required>
+      <label for="message">ข้อความ</label>
+      <textarea id="message" name="message" rows="5" maxlength="1000" required></textarea>
+      <button type="submit" disabled>ส่งข้อความ</button>
+      <p id="status" role="status">กำลังเชื่อมต่อ…</p>
+    </form>
+  </main>
+  <script type="module" src="./player.js"></script>
+</body>
+</html>

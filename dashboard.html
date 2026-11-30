@@ -1,14 +1,23 @@
 <!doctype html>
 <html lang="th">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Message Wall</title>
-<link rel="stylesheet" href="./style.css">
-<main>
-<section id="dashboard">
-<header><div><h1>Message Wall</h1><p>ข้อความจากผู้ร่วมกิจกรรม</p></div>
-<button id="random" disabled>⚄ สุ่มเปิดการ์ด</button></header>
-<div id="cards"></div>
-</section>
-<p id="status" role="status">กำลังเชื่อมต่อ…</p></main>
-<script type="module" src="./dashboard.js?v=2"></script>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard · Message Wall</title>
+  <link rel="stylesheet" href="./style.css?v=3">
+</head>
+<body>
+  <main class="wall">
+    <header class="brand"><span class="brand-mark" aria-hidden="true">✦</span> Message Wall</header>
+    <section id="dashboard" aria-labelledby="wall-title">
+      <div class="wall-heading">
+        <h1 id="wall-title">ข้อความจากผู้ร่วมกิจกรรม</h1>
+        <button id="random" type="button" disabled><span aria-hidden="true">⚄</span> สุ่มเปิดการ์ด</button>
+      </div>
+      <p id="status" role="status">กำลังเชื่อมต่อ…</p>
+      <div id="cards"></div>
+    </section>
+  </main>
+  <script type="module" src="./dashboard.js?v=2"></script>
+</body>
+</html>
