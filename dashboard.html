@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="th">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Message Wall</title>
+<link rel="stylesheet" href="./style.css">
+<main>
+<section id="access"><h1>Message Wall</h1><p>เข้าสู่ระบบสำหรับผู้จัดกิจกรรม</p><button id="login" disabled>เข้าสู่ระบบด้วย Google</button></section>
+<section id="dashboard" hidden>
+<div id="admin-bar"><button id="logout">ออกจากระบบ</button></div>
+<header><div><h1>Message Wall</h1><p>ข้อความจากผู้ร่วมกิจกรรม</p></div>
+<button id="random" disabled>⚄ สุ่มเปิดการ์ด</button></header>
+<div id="cards"></div>
+</section>
+<p id="status" role="status">กำลังเชื่อมต่อ…</p></main>
+<script type="module" src="./dashboard.js"></script>
