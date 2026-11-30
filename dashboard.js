@@ -16,6 +16,7 @@ function updateRandom() {
 function renderCard(id, openCard) {
   const card = document.createElement('article');
   const copy = document.createElement('p');
+  const author = document.createElement('small');
   const button = document.createElement('button');
   const closed = document.createElement('span');
   closed.textContent = '✉';
